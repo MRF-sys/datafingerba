@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Monitoring Absensi Harian (Fingerprint)</title>
+    <title>Absensi Finger Print(Fingerprint)</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -137,7 +137,7 @@
 <div class="container">
     <!-- HALAMAN PENCARIAN NIK -->
     <div id="login-section" class="login-box">
-        <h2>Absensi Harian (Fingerprint)</h2>
+        <h2>Absensi (Fingerprint)</h2>
         <div class="form-group">
             <label for="nik">NIK Karyawan</label>
             <input type="text" id="nik" placeholder="Masukkan NIK Anda" required onkeypress="if(event.key==='Enter') cekAbsensi()">
@@ -149,14 +149,14 @@
 
     <!-- HALAMAN HASIL ABSENSI -->
     <div id="dashboard-section">
-        <h2>Rekap Absensi Harian (Fingerprint)</h2>
+        <h2>Rekap Absensi (Fingerprint)</h2>
         <div class="profile-box">
             <strong>NIK:</strong> <span id="disp-nik"></span><br>
             <strong>Nama:</strong> <span id="disp-nama"></span><br>
             <strong>Departemen:</strong> <span id="disp-departemen"></span><br>
             <strong>Keterangan:</strong> <span id="disp-keterangan"></span>
         </div>
-
+        <h2>untuk keterangan yang "No Finger", Silahkan buat Berita Acaranya</h2>
         <div class="table-responsive">
             <table>
                 <thead>
@@ -179,7 +179,7 @@
 
 <script>
     // GANTI DENGAN URL WEB APP GOOGLE APPS SCRIPT ANDA (DIAKHIRI /exec)
-    const SCRIPT_URL = "TEMPEL_URL_APPS_SCRIPT_DISINI";
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbziQRmIORhbt3YiXwNt8Zq9oeYRMxWb2n8UDc4AQsKLBInSRRzla8NG4POFYO9GHzSJLA/exec";
 
     function cekAbsensi() {
         const nik = document.getElementById("nik").value.trim();
